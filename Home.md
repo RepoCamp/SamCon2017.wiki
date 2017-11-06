@@ -1,12 +1,7 @@
 Welcome to the Samvera Connect 2017 Intro to Samvera Wiki!
 
 ### Preparation
-  * [Rails for Zombies](http://railsforzombies.org)
-  * [Virtual Machine Setup](Initial-Vagrant-Setup)
-
-### Setup and orientation
-  * [Generate a Hyrax 2.x application](Vagrant-Based-Hyrax-Setup)
-  * [Hyrax Stack Walkthrough](Hyrax-Stack-Walkthrough)
+  * [Virtual Machine Setup](Initial-Vagrant-Setup) <- use this if we gave you a thumb drive  
   * [Run Test Suite](Run-Test-Suite)
 
 ### Metadata Customization
