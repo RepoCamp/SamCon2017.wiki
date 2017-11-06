@@ -41,4 +41,6 @@ Hydra software uses [rspec](http://rspec.info/) for testing. When we generated a
 * What does "pending" mean in the context of our test suite?
 * What does that `Randomized with seed` line mean? What are we randomizing and why?
 
-Next: [Add a metadata field](4.-Add-a-metadata-field,-with-feature-and-unit-tests)
+Next: [Add a metadata field](Add-a-metadata-field,-with-feature-and-unit-tests)
+
+[HOME](Home)
