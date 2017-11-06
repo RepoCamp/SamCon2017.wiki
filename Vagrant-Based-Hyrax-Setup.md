@@ -45,7 +45,7 @@ This guide walks you through the steps to set up a template generated instance o
     ```
 1. Point your solr config at the local (already downloaded) solr instance in `/var/tmp` by adding these lines to the top of  `hyrax-demo/.solr_wrapper`:
     ```
-    version: 6.6.0
+    version: 6.6.2
     download_dir: /var/tmp
     ```
 1. Point your fedora config at the local (already downloaded) fedora instance in `/var/tmp` by adding these lines to the end of `hyrax-demo/.fcrepo_wrapper`:
