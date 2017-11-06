@@ -27,13 +27,8 @@
 2. Make a directory called `spec/fixtures` and add the [fake_text1.pdf](https://github.com/RepoCamp/oxford2017/tree/add_metadata_field/spec/fixtures) file to it.
 3. Run your test suite again, and it should pass this time:
     ```bash
-    bundle exec rake ci
-    ```
-    OR
-    Run your feature test by itself:
-    1. Start solr test environment: `solr_wrapper --config config/solr_wrapper_test.yml`
-    1. Start fcrepo in test environment: `fcrepo_wrapper --config config/fcrepo_wrapper_test.yml`
-    1. Run just the test you want to focus on: `rspec spec/features/create_etd_spec.rb`
+     rspec spec/features/create_etd_spec.rb    
+    ```    
 1. The test should pass. We just wrote a test for the behavior we already observed in our development environment.
     
 
