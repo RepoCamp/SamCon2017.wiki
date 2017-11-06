@@ -1,4 +1,7 @@
 ## From a Thumbdrive
+
+**NOTE:** You will need about 8GB free space on your hard disk to run the tutorial
+
 * Install Vagrant & VirtualBox if you haven’t (on the thumbdrive)
 * Copy the `tutorial` folder from the thumbdrive to your laptop
 * Open a terminal window and change to the `tutorial/vagrant` directory
