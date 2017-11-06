@@ -17,7 +17,9 @@
       choose('open')
       check('agreement')
       click_on('Files')
-      attach_file('files[]', "#{fixture_path}/fake_text1.pdf")
+      within('#addfiles') do
+        attach_file('files[]', "#{fixture_path}/fake_text1.pdf")
+      end
       click_on('Save')
       expect(page).to have_content 'Your files are being processed'
       expect(page).to have_content 'Journey to Skull Island'
