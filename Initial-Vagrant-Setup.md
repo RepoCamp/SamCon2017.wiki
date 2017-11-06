@@ -8,4 +8,6 @@ Ask for help if you don’t end up with a prompt like
 `vagrant@camper:~$ `  ← when you see this,  
 you’re ready for the tutorial exercises.
 
-**Next:** [Generate a Hyrax 2.x application](1.-Vagrant-Based-Hyrax-Setup)
+**Next:** [Set up and run the Test Suite](Run-Test-Suite)
+
+[HOME](Home)
