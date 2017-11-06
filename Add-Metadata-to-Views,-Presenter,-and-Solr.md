@@ -111,3 +111,7 @@ You can see [all the changes made during this exercise on the github repo](https
 ### Pair exercise
 
 We added one metadata field here: degree. Choose either department or school and add a second metadata field. Or, define your own metadata field, as long as you pick something that can be a simple string.
+
+Next: [Searching and faceting metadata](Add-Metadata-to-search-results-and-facets)
+
+[HOME](Home)
