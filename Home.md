@@ -1,4 +1,4 @@
-Welcome to the 2017 Oxford wiki!
+Welcome to the Samvera Connect 2017 Intro to Samvera Wiki!
 
 ### Preparation
   * [Rails for Zombies](http://railsforzombies.org)
