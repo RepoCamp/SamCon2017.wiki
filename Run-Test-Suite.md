@@ -20,6 +20,7 @@ Hydra software uses [rspec](http://rspec.info/) for testing. When we generated a
         gem 'shoulda-matchers'
       end
     ```
+    **NOTE:** Some of these gems may already be included in your gem file with more specific versions, you can't have duplicates, so you can remove the less specific line in case of any conflicts.
 1. Run `bundle install` to make sure those gems are installed
 1. Add [this `rails_helper.rb` file](https://github.com/RepoCamp/oxford2017/blob/setup_test_suite/spec/rails_helper.rb) to the `spec` folder
 1. Add [this `spec_helper.rb` file](https://github.com/RepoCamp/oxford2017/blob/setup_test_suite/spec/spec_helper.rb) to the `spec` folder
@@ -27,6 +28,19 @@ Hydra software uses [rspec](http://rspec.info/) for testing. When we generated a
     ```
     download_dir: /var/tmp
     ```
+1. Start a test solr & fedora server
+    1. Open a new terminal window
+    1. Change directory `cd` to your vagrant directory
+    1. Connect to your virtual machine using `vagrant ssh`
+    1. start your test server `cd /vagrant/connect2017 && rake hydra:test_server`
+1. Start a new window to run your tests
+    1. Open a new terminal window
+    1. Change directory `cd` to your vagrant directory
+    1. Connect to your virtual machine using `vagrant ssh`
+    1. start your test server `cd /vagrant/connect2017 && rake spec`
+
+
+**ALTERNATE STEPS** 
 1. Add [this `ci.rake` file](https://github.com/RepoCamp/oxford2017/blob/setup_test_suite/lib/tasks/ci.rake) to `lib/tasks`
 1. Run `rake ci`. You should see a passing test suite.
 
