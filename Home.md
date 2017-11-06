@@ -1,5 +1,8 @@
 Welcome to the Samvera Connect 2017 Intro to Samvera Wiki!
 
+WiFi: Hilton Meeting
+PW: samvera1
+
 ### Preparation
   * [Virtual Machine Setup](Initial-Vagrant-Setup) <- use this if we gave you a thumb drive  
   * [Run Test Suite](Run-Test-Suite)
