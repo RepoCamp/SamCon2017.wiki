@@ -168,3 +168,7 @@ You can see [all the changes made during this exercise on the github repo](https
 ### Pair exercise
 
 We added one metadata field here: degree. Choose either department or school and add a second metadata field. Or, define your own metadata field, as long as you pick something that can be a simple string.
+
+Next: [Add metadata to views & Solr](Add-Metadata-to-Views,-Presenter,-and-Solr)
+
+[HOME](Home)
