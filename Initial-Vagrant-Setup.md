@@ -13,6 +13,14 @@ Ask for help if you don’t end up with a prompt like
 `vagrant@camper:~$ `  ← when you see this,  
 you’re ready for the tutorial exercises.
 
+## Run the demo applications
+* After you connect to the virtual machine, you should have the `vagrant@camper:~$` prompt
+* Change to the demo directory `cd /vagrant/connect2017`
+* Install gems using `bundle install`
+* Setup your database using `rails db:migrate`
+* Start the application using `rails hydra:server`
+* Visit the demo app at [http://localhost:3000](http://localhost:3000)
+
 **Next:** [Set up and run the Test Suite](Run-Test-Suite)
 
 [HOME](Home)
