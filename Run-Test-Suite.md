@@ -24,10 +24,6 @@ Hydra software uses [rspec](http://rspec.info/) for testing. When we generated a
 1. Run `bundle install` to make sure those gems are installed
 1. Add [this `rails_helper.rb` file](https://github.com/RepoCamp/oxford2017/blob/setup_test_suite/spec/rails_helper.rb) to the `spec` folder
 1. Add [this `spec_helper.rb` file](https://github.com/RepoCamp/oxford2017/blob/setup_test_suite/spec/spec_helper.rb) to the `spec` folder
-1. Edit `config/solr_wrapper_test.yml` and `config/fcrepo_wrapper_test.yml` to add this line (so they will use our already downloaded version of the software):
-    ```
-    download_dir: /var/tmp
-    ```
 1. Start a test solr & fedora server
     1. Open a new terminal window
     1. Change directory `cd` to your vagrant directory
